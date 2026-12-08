@@ -215,3 +215,7 @@ Ignore rules do not erase previously committed files or history.
 Use this handbook's [MIT license](LICENSE) for its source and original learning
 material. Linked resources, dependencies, and downloaded model weights retain
 their own licenses.
+
+## Commit hooks
+
+Run once per clone: `git config core.hooksPath scripts/hooks` (blocks bad commit subjects; tests: `python3 scripts/test_commit_subject_check.py`).
